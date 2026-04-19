@@ -1,0 +1,48 @@
+<view class="page">
+  <view class="toolbar">
+    <view>
+      <view class="toolbar__title">今天吃点什么？</view>
+      <view class="toolbar__desc">基于你的偏好和预算，给出一份可演示的推荐结果。</view>
+    </view>
+    <t-button size="small" theme="primary" loading="{{loading}}" bindtap="refreshRecommendations">
+      刷新推荐
+    </t-button>
+  </view>
+
+  <view wx:if="{{loading}}" class="loading-wrap">
+    <t-loading theme="spinner" size="56rpx" text="AI 正在整理推荐" />
+  </view>
+
+  <view wx:elif="{{items.length}}" class="recommend-list">
+    <view
+      class="recommend-card"
+      wx:for="{{items}}"
+      wx:key="dish_id"
+      data-id="{{item.dish_id}}"
+      bindtap="goDishDetail"
+    >
+      <view class="recommend-card__top">
+        <view>
+          <view class="recommend-card__title">{{item.dish_name}}</view>
+          <view class="recommend-card__meta">{{item.stall_name}}</view>
+        </view>
+        <view class="recommend-card__price">¥{{item.price}}</view>
+      </view>
+
+      <view class="reason-list">
+        <t-tag
+          wx:for="{{item.reasons}}"
+          wx:key="*this"
+          class="reason-tag"
+          theme="primary"
+          variant="light"
+          shape="round"
+        >
+          {{item}}
+        </t-tag>
+      </view>
+    </view>
+  </view>
+
+  <view wx:else class="empty-state">暂无推荐结果，点击上方按钮再试一次</view>
+</view>

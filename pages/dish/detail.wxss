@@ -1,0 +1,136 @@
+.page {
+  min-height: 100vh;
+  padding-bottom: 340rpx;
+  background: #f6f7fb;
+}
+
+.loading-wrap,
+.empty-state {
+  padding: 140rpx 0;
+  color: #6b7280;
+  text-align: center;
+}
+
+.content {
+  padding: 24rpx;
+  box-sizing: border-box;
+}
+
+.hero-card {
+  overflow: hidden;
+  border-radius: 30rpx;
+  background: #ffffff;
+  box-shadow: 0 12rpx 36rpx rgba(15, 23, 42, 0.06);
+}
+
+.image-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 702rpx;
+  height: 320rpx;
+  color: #9ca3af;
+  font-size: 28rpx;
+  background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+}
+
+.hero-card__body {
+  padding: 28rpx;
+}
+
+.hero-card__title {
+  color: #111827;
+  font-size: 36rpx;
+  font-weight: 700;
+}
+
+.hero-card__price {
+  margin-top: 12rpx;
+  color: #0052d9;
+  font-size: 34rpx;
+  font-weight: 700;
+}
+
+.hero-card__meta {
+  margin-top: 14rpx;
+  color: #6b7280;
+  font-size: 24rpx;
+}
+
+.hero-card__desc {
+  margin-top: 18rpx;
+  color: #374151;
+  font-size: 26rpx;
+  line-height: 1.7;
+}
+
+.section-title {
+  margin: 28rpx 6rpx 20rpx;
+  color: #111827;
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.rating-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18rpx;
+}
+
+.rating-card {
+  padding: 24rpx;
+  border-radius: 24rpx;
+  background: #ffffff;
+  box-shadow: 0 10rpx 30rpx rgba(15, 23, 42, 0.05);
+}
+
+.rating-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14rpx;
+  gap: 20rpx;
+}
+
+.rating-card__user {
+  color: #111827;
+  font-size: 26rpx;
+  font-weight: 600;
+}
+
+.rating-card__time {
+  color: #9ca3af;
+  font-size: 22rpx;
+}
+
+.rating-card__comment {
+  margin-top: 14rpx;
+  color: #4b5563;
+  font-size: 24rpx;
+  line-height: 1.7;
+}
+
+.composer {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 24rpx 24rpx calc(24rpx + env(safe-area-inset-bottom));
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 -12rpx 32rpx rgba(15, 23, 42, 0.08);
+  backdrop-filter: blur(8px);
+}
+
+.composer__title {
+  margin-bottom: 16rpx;
+  color: #111827;
+  font-size: 28rpx;
+  font-weight: 600;
+}
+
+.composer__input {
+  margin: 20rpx 0;
+  overflow: hidden;
+  border-radius: 24rpx;
+  background: #f8fafc;
+}

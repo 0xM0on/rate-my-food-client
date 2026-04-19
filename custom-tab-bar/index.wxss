@@ -1,0 +1,9 @@
+.custom-tab-bar {
+  padding-bottom: env(safe-area-inset-bottom);
+  background: #ffffff;
+  box-shadow: 0 -8rpx 24rpx rgba(15, 23, 42, 0.06);
+}
+
+.custom-tab-bar__inner {
+  --td-tab-bar-bg-color: #ffffff;
+}

@@ -1,0 +1,46 @@
+.page {
+  min-height: 100vh;
+  padding: 24rpx;
+  box-sizing: border-box;
+  background: #f6f7fb;
+}
+
+.loading-wrap,
+.empty-state {
+  padding: 140rpx 0;
+  color: #6b7280;
+  text-align: center;
+}
+
+.rating-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18rpx;
+}
+
+.rating-card {
+  padding: 28rpx;
+  border-radius: 26rpx;
+  background: #ffffff;
+  box-shadow: 0 10rpx 30rpx rgba(15, 23, 42, 0.05);
+}
+
+.rating-card__title {
+  margin-bottom: 14rpx;
+  color: #111827;
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.rating-card__comment {
+  margin-top: 14rpx;
+  color: #4b5563;
+  font-size: 24rpx;
+  line-height: 1.7;
+}
+
+.rating-card__time {
+  margin-top: 18rpx;
+  color: #9ca3af;
+  font-size: 22rpx;
+}

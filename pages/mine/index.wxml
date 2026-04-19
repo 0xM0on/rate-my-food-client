@@ -1,0 +1,26 @@
+<view class="page">
+  <view wx:if="{{loading}}" class="loading-wrap">
+    <t-loading theme="spinner" size="56rpx" text="正在加载个人信息" />
+  </view>
+
+  <block wx:elif="{{user}}">
+    <view class="profile-card">
+      <view class="avatar">{{avatarText}}</view>
+      <view class="profile-info">
+        <view class="profile-name">{{user.nickname || '未设置昵称'}}</view>
+        <view class="profile-email">{{user.email}}</view>
+      </view>
+    </view>
+
+    <view class="section">
+      <t-cell-group>
+        <t-cell title="我的评价" note="查看我提交过的评分" arrow bindtap="goRatings" />
+        <t-cell title="偏好设置" note="编辑预算和口味偏好" arrow bindtap="goProfile" />
+      </t-cell-group>
+    </view>
+
+    <view class="logout-wrap">
+      <t-button theme="danger" variant="outline" block bindtap="logout">退出登录</t-button>
+    </view>
+  </block>
+</view>

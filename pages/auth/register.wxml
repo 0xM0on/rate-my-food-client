@@ -1,0 +1,46 @@
+<view class="page">
+  <view class="hero">
+    <view class="hero__title">创建一个演示账号</view>
+    <view class="hero__desc">先发送验证码，再填写验证码和密码完成注册。</view>
+  </view>
+
+  <view class="panel">
+    <view class="section-title">步骤一：发送验证码</view>
+    <t-input
+      label="邮箱"
+      type="text"
+      placeholder="请输入邮箱"
+      value="{{email}}"
+      bindchange="onEmailChange"
+    />
+    <t-button theme="default" size="large" block loading="{{sending}}" bindtap="sendCode">
+      {{codeSent ? '重新发送验证码' : '发送验证码'}}
+    </t-button>
+
+    <view class="divider"></view>
+
+    <view class="section-title">步骤二：完成注册</view>
+    <t-input
+      label="验证码"
+      type="text"
+      placeholder="请输入验证码"
+      value="{{code}}"
+      bindchange="onCodeChange"
+    />
+    <t-input
+      label="密码"
+      type="password"
+      placeholder="请输入密码"
+      value="{{password}}"
+      bindchange="onPasswordChange"
+    />
+    <t-button theme="primary" size="large" block loading="{{loading}}" bindtap="handleRegister">
+      注册并返回登录
+    </t-button>
+
+    <view class="link-row">
+      <text class="link-text">已经有账号？</text>
+      <text class="link-action" bindtap="goLogin">去登录</text>
+    </view>
+  </view>
+</view>

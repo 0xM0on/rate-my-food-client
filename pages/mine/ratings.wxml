@@ -1,0 +1,16 @@
+<view class="page">
+  <view wx:if="{{loading}}" class="loading-wrap">
+    <t-loading theme="spinner" size="56rpx" text="正在加载我的评价" />
+  </view>
+
+  <view wx:elif="{{ratings.length}}" class="rating-list">
+    <view class="rating-card" wx:for="{{ratings}}" wx:key="id">
+      <view class="rating-card__title">{{item.dishName}}</view>
+      <t-rate value="{{item.rating}}" disabled size="28rpx" />
+      <view class="rating-card__comment">{{item.comment || '这条评价没有文字内容。'}}</view>
+      <view class="rating-card__time">{{item.displayTime}}</view>
+    </view>
+  </view>
+
+  <view wx:else class="empty-state">你还没有提交过评价</view>
+</view>

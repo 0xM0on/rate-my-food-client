@@ -1,0 +1,53 @@
+<view class="page">
+  <view wx:if="{{loading}}" class="loading-wrap">
+    <t-loading theme="spinner" size="56rpx" text="正在加载菜品详情" />
+  </view>
+
+  <block wx:elif="{{dish}}">
+    <view class="content">
+      <view class="hero-card">
+        <block wx:if="{{dish.image_url}}">
+          <t-image src="{{dish.image_url}}" mode="aspectFill" width="702rpx" height="320rpx" />
+        </block>
+        <view wx:else class="image-placeholder">暂无菜品图片</view>
+
+        <view class="hero-card__body">
+          <view class="hero-card__title">{{dish.name}}</view>
+          <view class="hero-card__price">¥{{dish.price}}</view>
+          <view class="hero-card__meta">{{dish.category}} · {{dish.status === 'on_sale' ? '在售' : '已下架'}}</view>
+          <view class="hero-card__desc">{{dish.description || '这个菜品还没有填写描述。'}}</view>
+        </view>
+      </view>
+
+      <view class="section-title">最新评价</view>
+
+      <view wx:if="{{ratings.length}}" class="rating-list">
+        <view class="rating-card" wx:for="{{ratings}}" wx:key="id">
+          <view class="rating-card__header">
+            <view class="rating-card__user">用户 #{{item.user_id}}</view>
+            <view class="rating-card__time">{{item.displayTime}}</view>
+          </view>
+          <t-rate value="{{item.rating}}" disabled size="28rpx" />
+          <view class="rating-card__comment">{{item.comment || '这位用户没有留下文字评价。'}}</view>
+        </view>
+      </view>
+
+      <view wx:else class="empty-state">还没有人评价，来抢个沙发吧</view>
+    </view>
+
+    <view class="composer">
+      <view class="composer__title">写一条评价</view>
+      <t-rate value="{{ratingValue}}" bind:change="onRateChange" />
+      <view class="composer__input">
+        <t-textarea
+          placeholder="说说口味、价格或分量感受"
+          value="{{comment}}"
+          bindchange="onCommentChange"
+        />
+      </view>
+      <t-button theme="primary" block loading="{{submitting}}" bindtap="submitRating">
+        提交评价
+      </t-button>
+    </view>
+  </block>
+</view>

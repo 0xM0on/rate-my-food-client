@@ -1,0 +1,45 @@
+<view class="page">
+  <view class="search-card">
+    <t-input
+      placeholder="搜索摊位、位置或简介"
+      value="{{searchValue}}"
+      bindchange="onSearchChange"
+    />
+  </view>
+
+  <view wx:if="{{loading}}" class="loading-wrap">
+    <t-loading theme="spinner" size="56rpx" text="正在加载摊位" />
+  </view>
+
+  <block wx:else>
+    <view wx:if="{{displayStalls.length}}" class="card-list">
+      <view
+        class="stall-card"
+        wx:for="{{displayStalls}}"
+        wx:key="id"
+        data-id="{{item.id}}"
+        bindtap="goDetail"
+      >
+        <block wx:if="{{item.image_url}}">
+          <t-image src="{{item.image_url}}" mode="aspectFill" width="686rpx" height="280rpx" />
+        </block>
+        <view wx:else class="image-placeholder">暂无摊位图片</view>
+
+        <view class="stall-card__body">
+          <view class="stall-card__title">{{item.name}}</view>
+          <view class="stall-card__meta">{{item.location || '位置待补充'}}</view>
+          <view class="stall-card__desc">{{item.description || '这个摊位还没有填写简介。'}}</view>
+        </view>
+      </view>
+    </view>
+
+    <view wx:else class="empty-state">没有找到匹配的摊位</view>
+
+    <view class="footer-action">
+      <t-button wx:if="{{hasMore}}" theme="default" block loading="{{loadingMore}}" bindtap="loadMore">
+        加载更多
+      </t-button>
+      <view wx:else class="footer-text">已经到底了</view>
+    </view>
+  </block>
+</view>

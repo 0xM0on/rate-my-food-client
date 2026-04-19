@@ -1,0 +1,76 @@
+.page {
+  min-height: 100vh;
+  padding: 24rpx 24rpx 40rpx;
+  box-sizing: border-box;
+  background: #f5f7fa;
+}
+
+.search-card {
+  padding: 20rpx;
+  border-radius: 28rpx;
+  background: #ffffff;
+  box-shadow: 0 10rpx 32rpx rgba(15, 23, 42, 0.05);
+}
+
+.loading-wrap,
+.empty-state {
+  padding: 120rpx 0;
+  color: #6b7280;
+  text-align: center;
+}
+
+.card-list {
+  margin-top: 24rpx;
+}
+
+.stall-card {
+  margin-bottom: 24rpx;
+  overflow: hidden;
+  border-radius: 28rpx;
+  background: #ffffff;
+  box-shadow: 0 12rpx 36rpx rgba(15, 23, 42, 0.06);
+}
+
+.image-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 686rpx;
+  height: 280rpx;
+  color: #9ca3af;
+  font-size: 28rpx;
+  background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
+}
+
+.stall-card__body {
+  padding: 24rpx;
+}
+
+.stall-card__title {
+  color: #111827;
+  font-size: 34rpx;
+  font-weight: 700;
+}
+
+.stall-card__meta {
+  margin-top: 10rpx;
+  color: #0052d9;
+  font-size: 24rpx;
+}
+
+.stall-card__desc {
+  margin-top: 16rpx;
+  color: #6b7280;
+  font-size: 26rpx;
+  line-height: 1.7;
+}
+
+.footer-action {
+  padding: 12rpx 0 24rpx;
+}
+
+.footer-text {
+  color: #9ca3af;
+  font-size: 24rpx;
+  text-align: center;
+}

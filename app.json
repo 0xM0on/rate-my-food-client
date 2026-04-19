@@ -1,0 +1,46 @@
+{
+  "darkmode": true,
+  "pages": [
+    "pages/auth/login",
+    "pages/auth/register",
+    "pages/home/index",
+    "pages/recommend/index",
+    "pages/mine/index",
+    "pages/stall/detail",
+    "pages/dish/detail",
+    "pages/mine/ratings",
+    "pages/mine/profile",
+    "pages/gulp-error/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "Rate My Food",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f6f7fb",
+    "backgroundTextStyle": "light"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#7a7e83",
+    "selectedColor": "#0052d9",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/recommend/index",
+        "text": "推荐"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "text": "我的"
+      }
+    ]
+  },
+  "themeLocation": "theme.json",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

@@ -1,0 +1,84 @@
+.page {
+  min-height: 100vh;
+  padding: 24rpx;
+  box-sizing: border-box;
+  background: #f6f7fb;
+}
+
+.toolbar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20rpx;
+  padding: 28rpx;
+  border-radius: 28rpx;
+  background: linear-gradient(135deg, #0052d9 0%, #3383ff 100%);
+  color: #ffffff;
+}
+
+.toolbar__title {
+  font-size: 36rpx;
+  font-weight: 700;
+}
+
+.toolbar__desc {
+  margin-top: 10rpx;
+  font-size: 24rpx;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+.loading-wrap,
+.empty-state {
+  padding: 140rpx 0;
+  color: #6b7280;
+  text-align: center;
+}
+
+.recommend-list {
+  margin-top: 24rpx;
+}
+
+.recommend-card {
+  margin-bottom: 20rpx;
+  padding: 28rpx;
+  border-radius: 28rpx;
+  background: #ffffff;
+  box-shadow: 0 12rpx 36rpx rgba(15, 23, 42, 0.06);
+}
+
+.recommend-card__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20rpx;
+}
+
+.recommend-card__title {
+  color: #111827;
+  font-size: 32rpx;
+  font-weight: 700;
+}
+
+.recommend-card__meta {
+  margin-top: 10rpx;
+  color: #6b7280;
+  font-size: 24rpx;
+}
+
+.recommend-card__price {
+  color: #0052d9;
+  font-size: 32rpx;
+  font-weight: 700;
+}
+
+.reason-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+  margin-top: 20rpx;
+}
+
+.reason-tag {
+  margin-right: 0;
+}

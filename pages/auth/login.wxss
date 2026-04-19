@@ -1,0 +1,67 @@
+.page {
+  min-height: 100vh;
+  padding: 72rpx 32rpx;
+  box-sizing: border-box;
+  background: linear-gradient(180deg, #f5f8ff 0%, #f7f7f7 36%, #ffffff 100%);
+}
+
+.hero {
+  margin-top: 60rpx;
+}
+
+.hero__badge {
+  display: inline-block;
+  padding: 10rpx 20rpx;
+  border-radius: 999rpx;
+  background: #e8f3ff;
+  color: #0052d9;
+  font-size: 24rpx;
+  font-weight: 600;
+}
+
+.hero__title {
+  margin-top: 28rpx;
+  color: #111827;
+  font-size: 52rpx;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.hero__desc {
+  margin-top: 20rpx;
+  color: #6b7280;
+  font-size: 28rpx;
+  line-height: 1.7;
+}
+
+.panel {
+  margin-top: 52rpx;
+  padding: 32rpx;
+  border-radius: 32rpx;
+  background: #ffffff;
+  box-shadow: 0 16rpx 48rpx rgba(15, 23, 42, 0.08);
+}
+
+.panel t-input + t-input {
+  margin-top: 20rpx;
+}
+
+.panel t-button {
+  margin-top: 36rpx;
+}
+
+.link-row {
+  margin-top: 28rpx;
+  text-align: center;
+  font-size: 26rpx;
+}
+
+.link-text {
+  color: #6b7280;
+}
+
+.link-action {
+  margin-left: 8rpx;
+  color: #0052d9;
+  font-weight: 600;
+}
